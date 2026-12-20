@@ -1,0 +1,15 @@
+container_number,shipping_line,vessel_name,berth_code,importer,destination_city,size_type,inspection_channel,arrival_date,gate_out_date,dwell_days,base_handling_fee,demurrage_fee,total_port_and_customs_value
+CMAU4829101,"CMA CGM","CMA CGM Pointe-Noire",QUAI-G1,"Congo Retail Group",Pointe-Noire,"40ft Standard","Green - Auto","2026-10-02 08:15:00","2026-10-05 14:30:00",3,450.00,0.00,1650.00
+CMAU4829102,"CMA CGM","CMA CGM Pointe-Noire",QUAI-G1,"Kouilou Energy Services",Pointe-Noire,"40ft Reefer","Red - Physical Scan","2026-10-02 08:45:00","2026-10-12 16:00:00",10,620.00,540.00,4560.00
+CMAU5590112,"CMA CGM","CMA CGM Pointe-Noire",QUAI-G1,"Kouilou Energy Services",Pointe-Noire,"40ft Reefer","Red - Physical Scan","2026-12-05 10:15:00","2026-12-14 15:00:00",9,620.00,480.00,4700.00
+MSKU9102834,"Maersk Line","Maersk Congo",QUAI-G1,"Brazza BTP Construction",Brazzaville,"40ft Standard","Red - Physical Scan","2026-10-08 11:00:00","2026-10-18 10:15:00",10,450.00,600.00,3950.00
+MSKU9102835,"Maersk Line","Maersk Congo",QUAI-G1,"Niari Agro-Import",Dolisie,"20ft Standard","Green - Auto","2026-10-08 11:20:00","2026-10-10 09:45:00",2,280.00,0.00,1130.00
+MSKU9188271,"Maersk Line","Maersk Congo",QUAI-G1,"Atlantique Telecom SA",Brazzaville,"20ft Standard","Yellow - Doc Check","2026-11-19 14:00:00","2026-11-27 11:00:00",8,280.00,360.00,1940.00
+MSCU7734120,"MSC (Mediterranean Shipping)","MSC Loango",QUAI-G2,"Atlantique Telecom SA",Brazzaville,"20ft Standard","Yellow - Doc Check","2026-10-15 06:30:00","2026-10-22 15:10:00",7,280.00,240.00,1970.00
+MSCU7734121,"MSC (Mediterranean Shipping)","MSC Loango",QUAI-G2,"Congo Retail Group",Pointe-Noire,"40ft Reefer","Green - Auto","2026-10-15 07:00:00","2026-10-17 11:30:00",2,620.00,0.00,2720.00
+MSCU7790144,"MSC (Mediterranean Shipping)","MSC Loango",QUAI-G2,"Congo Retail Group",Pointe-Noire,"40ft Standard","Green - Auto","2026-12-01 07:45:00","2026-12-03 15:20:00",2,450.00,0.00,2200.00
+HLCU3398120,Hapag-Lloyd,"Hapag Kouilou",QUAI-G2,"Mayombe Timber & Hardware",Pointe-Noire,"40ft Standard","Red - Physical Scan","2026-11-01 13:10:00","2026-11-14 17:00:00",13,450.00,960.00,4560.00
+HLCU3398121,Hapag-Lloyd,"Hapag Kouilou",QUAI-G2,"Kouilou Energy Services",Pointe-Noire,"40ft Standard","Green - Auto","2026-11-01 13:40:00","2026-11-04 10:00:00",3,450.00,0.00,2350.00
+HLCU3399450,Hapag-Lloyd,"Hapag Kouilou",QUAI-G2,"Mayombe Timber & Hardware",Pointe-Noire,"20ft Standard","Yellow - Doc Check","2026-12-08 16:00:00",NULL,6,280.00,120.00,1500.00
+CMAU5501928,"CMA CGM","CMA CGM Brazzaville",QUAI-G1,"Brazza BTP Construction",Brazzaville,"40ft Standard","Red - Physical Scan","2026-11-10 09:00:00","2026-11-21 14:20:00",11,450.00,720.00,3920.00
+CMAU5501929,"CMA CGM","CMA CGM Brazzaville",QUAI-G1,"Niari Agro-Import",Dolisie,"40ft Reefer","Green - Auto","2026-11-10 09:30:00","2026-11-13 16:45:00",3,620.00,0.00,2270.00
